@@ -443,6 +443,7 @@ Table of contents
 
 - [Genie](https://www.genie.xyz/)
 - [Gem](https://www.gem.xyz/)
+- [Raster](https://www.raster.art/)
 
 ## **NFT Showcases**
 - [Cyber](https://oncyber.io/)
