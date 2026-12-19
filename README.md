@@ -438,6 +438,7 @@ Table of contents
 - [Wax](https://wax.io/)
 - [Unifty](https://unifty.io/)
 - [Unique.One](https://www.unique.one/)
+- [veX](https://ve.exchange/)
 
 ## **NFT Aggregators**
 
