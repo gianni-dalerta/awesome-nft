@@ -269,6 +269,7 @@ Table of contents
 - [CryptoSaga](https://cryptosaga.io/)
 - [Cryptovoxels](https://www.cryptovoxels.com/)
 - [Decentraland](https://decentraland.org/)
+- [DeepShard](https://deepshard-mine.vercel.app/)
 - [Ember Sword](https://socouch.com/)
 - [Ether Kingdoms](https://wax.io/)
 - [Galleass](https://austingriffith.com/portfolio/galleass/)
