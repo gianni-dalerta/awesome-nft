@@ -473,6 +473,7 @@ Table of contents
 - [Unifty](https://unifty.io/)
 - [Valuables by Cent](https://v.cent.co/)
 - [Singular](https://singular.rmkr.app)
+- [SOLEasel](https://www.solana-nft-creator.com/) - No-code Solana minter with a trait layer collection generator
 
 
 ## **Composables**
